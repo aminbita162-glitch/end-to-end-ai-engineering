@@ -19,7 +19,7 @@ This is an evidence-first engineering portfolio. Every claim traces to source co
 2. Follow a case link to `./cases/<NN>/README.md` and `./cases/<NN>/engineering-evidence.md`.
 3. Cross-reference evidence IDs (`EVD-NN-NNN`) in [`docs/evidence/central-index.md`](./docs/evidence/central-index.md).
 
-**Evidence layers:** [`docs/evidence/`](./docs/evidence/) — claims, source inventory, verification status, source traceability notes, provenance rules. [`docs/engineering/`](./docs/engineering/) — cross-project architecture and engineering synthesis. [`cases/`](./cases/) — per-project engineering evidence with architecture, decisions, and gaps. [`reviews/`](./reviews/) and [`courses/`](./courses/) — authored technical evaluations and teaching materials (outside the 13 project nodes).
+**Evidence layers:** [`docs/evidence/`](./docs/evidence/) — claims, source inventory, verification status, source traceability notes, provenance rules. [`docs/engineering/`](./docs/engineering/) — cross-project architecture and engineering synthesis. [`cases/`](./cases/) — per-project engineering evidence with architecture, decisions, and gaps. [`reviews/`](./reviews/) and [`courses/`](./courses/) — authored technical evaluations and teaching materials (outside the 13 project nodes). [`MARKETPLACE.md`](./MARKETPLACE.md) — catalog of authored publications and agent skills with listing links; no product content is stored in this repository.
 
 **Independence:** Source/documentation observations only; no independent reproduction claimed.
 
@@ -287,6 +287,48 @@ See [`courses/senior-agentic-systems/README.md`](./courses/senior-agentic-system
 
 ---
 
+## Marketplace — Publications and Agent Skills
+
+![Marketplace — Publications and Agent Skills](./assets/marketplace.svg)
+
+Alongside the 13 systems, the portfolio catalogs the authored publications and agent skills produced by Azimi Innovation Lab: what each one is, what it is not, who it is for, and where it is listed. This repository stores descriptions and listing links only. **No publication text, prompt, skill source or reference code is published here.**
+
+| Shelf | Items | Access |
+|-------|-------|--------|
+| Reference publications | 6 | Paid |
+| Agent skills | 8 | Paid |
+| Free listings | 6 | Free |
+
+**Reference publications**
+
+| Publication | Form | Listed on |
+|-------------|------|-----------|
+| Production Agent Systems Engineering Package | 7 documents | [Alinme](https://www.alinme.com/marketplace/production-agent-systems-engineering-package) · [Gumroad](https://azimilab.gumroad.com/l/mbdbk) |
+| Agentic Systems Implementation Course Package | 5 documents | [Alinme](https://www.alinme.com/marketplace/agentic-systems-implementation-course-package) · [Gumroad](https://azimilab.gumroad.com/l/qzpafh) |
+| Agentic System Design Playbook | 101-page playbook | [Alinme](https://www.alinme.com/marketplace/agentic-system-design-playbook) · [Gumroad](https://azimilab.gumroad.com/l/bevmkx) |
+| Tool Contract Patterns for Production Agents | 2 documents | [Alinme](https://www.alinme.com/marketplace/tool-contract-patterns-for-production-agents) · [Gumroad](https://azimilab.gumroad.com/l/gsekjq) |
+| Agent Assurance Evidence Kit | 101-page guide with reference code | [Alinme](https://www.alinme.com/marketplace/agent-assurance-evidence-kit) · [Gumroad](https://azimilab.gumroad.com/l/zodrx) |
+| Senior AI Prompt Systems for Engineers — 1000 Prompts | 1,000 prompts, 113 pages | [Alinme](https://www.alinme.com/marketplace/senior-ai-prompt-systems-for-engineers-1000-prompts) · [Gumroad](https://azimilab.gumroad.com/l/hvwmjr) |
+
+**Agent skills**
+
+| Skill | Function | Listed on |
+|-------|----------|-----------|
+| Agentic System Reviewer | Severity-ranked review of agent systems | [Alinme](https://www.alinme.com/marketplace/agentic-system-reviewer) |
+| Senior Code Reviewer | Principal-level code review | [Alinme](https://www.alinme.com/marketplace/senior-code-reviewer) · [Agensi](https://www.agensi.io/skills/senior-code-reviewer) |
+| Reliability & Failure Semantics Reviewer | Reliability and failure-handling review | [Alinme](https://www.alinme.com/marketplace/reliability-failure-semantics-reviewer) · [Agensi](https://www.agensi.io/skills/reliability-failure-semantics-reviewer) |
+| Agentic Workflow Builder (Agensi: Production Workflow Builder) | Design-only workflow specifications | [Alinme](https://www.alinme.com/marketplace/agentic-workflow-builder) · [Agensi](https://www.agensi.io/skills/production-workflow-builder) |
+| Agent Audit Trail Reviewer | Grades audit logs as evidence | [Agensi](https://www.agensi.io/skills/agent-audit-trail-reviewer) |
+| Agent Evidence Control Card Writer | One-page evidence control cards | — |
+| Agent Human Oversight Auditor | Audits approval and oversight mechanisms | — |
+| Agent Auditor Question Bank | Audit-preparation question sets | — |
+
+**Full catalog:** [`MARKETPLACE.md`](./MARKETPLACE.md) — per-item scope, limits, audience, exact platform titles, free listings and verification notes.
+
+**Boundaries:** All items are authored professional material, not independent certifications, audits or endorsements. Items that refer to the EU AI Act, ISO/IEC 42001 or the NIST AI RMF are engineering aids and make no compliance claim. Observation date: 2026-11-22.
+
+---
+
 ## Known Limitations, Non-Production Disclosures, and Source Drift
 
 **No system in this portfolio is Production-Ready.** This is stated explicitly and consistently across the README, case files, and evidence index.
@@ -311,6 +353,8 @@ See [`courses/senior-agentic-systems/README.md`](./courses/senior-agentic-system
 
 **Source drift:** All source SHAs were observed 2026-10-17. Source repositories may have advanced since observation. The portfolio does not track live source changes — re-verification requires re-inspection.
 
+**Marketplace listings:** Titles, availability and links in [`MARKETPLACE.md`](./MARKETPLACE.md) were observed 2026-11-22 on public listing pages and may change. Listings are an index, not evidence of any system's production readiness.
+
 
 ---
 
@@ -321,6 +365,8 @@ See [`courses/senior-agentic-systems/README.md`](./courses/senior-agentic-system
 **15-minute review:** Read the [Flagship Deep Dives](#flagship-deep-dives) for AILORA, Aegis, and IBM. Check the [Capability Matrix](#cross-system-capability-matrix) for cross-cutting patterns. Follow evidence IDs in [`docs/evidence/central-index.md`](./docs/evidence/central-index.md).
 
 **60-minute review:** Read [`docs/evidence/schema.md`](./docs/evidence/schema.md) for ID conventions, then [`docs/evidence/provenance-rules.md`](./docs/evidence/provenance-rules.md) for observation methodology. Cross-reference [`claims.csv`](./docs/evidence/claims.csv) claim IDs against [`reviewer-notes.md`](./docs/evidence/reviewer-notes.md) gap IDs. Read per-case `engineering-evidence.md` files for ADRs, EVD records, and GAP records.
+
+**Catalog:** Read the [Marketplace](#marketplace--publications-and-agent-skills) section, then [`MARKETPLACE.md`](./MARKETPLACE.md) for per-item scope and limits.
 
 **Contact:** [LinkedIn](https://www.linkedin.com/in/amin-azimi-b010) · [Website](https://azimi-innovation-lab-website.vercel.app/)
 
@@ -361,10 +407,11 @@ cases/                   ← 13 per-project engineering evidence directories
 docs/
   evidence/              ← claims, source inventory, verification status, source traceability notes, schema, provenance rules
   engineering/           ← cross-project architecture synthesis
+MARKETPLACE.md           ← catalog of authored publications and agent skills (descriptions and listing links only)
 reviews/                 ← authored technical evaluations (PDF/DOCX)
 courses/                 ← senior-agentic-systems + understanding-ai-generated-code
 projects/                ← inherited engineering assets (legacy evidence preserved)
-assets/                  ← visual artifacts (hero.svg, atlas.svg)
+assets/                  ← visual artifacts (hero.svg, atlas.svg, marketplace.svg)
   images/
   diagrams/
   badges/
