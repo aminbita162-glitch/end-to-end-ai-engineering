@@ -1,2 +1,40 @@
+DIRECTIVE: Synchronize portfolio to canonical repository
+
+Objective
+Make azimilab2025-ai/end-to-end-ai-engineering the single source of truth by transferring the complete current local main history into it.
+
+Current state (verified)
+- Local branch: main at d36427c
+- origin: aminbita162-glitch/end-to-end-ai-engineering
+- upstream: azimilab2025-ai/end-to-end-ai-engineering
+- Local main is 46 commits ahead of upstream/main and 0 commits behind
+- Working tree is clean
+
+Rules
+- Execute only the steps listed below
+- Do not modify any portfolio files, evidence, documentation or structure
+- Do not create new files except the temporary restoration of this directive
+- All git operations must preserve existing history (fast-forward only)
+- Commit messages must be clean and contain no agent or personal references
+- After final verification, restore this file to its original two-line form and hard stop
+
+Steps
+1. Confirm current branch is main and working tree is clean
+2. Confirm local main is exactly 46 commits ahead of upstream/main
+3. Push local main to upstream main (git push upstream main)
+4. Verify upstream/main SHA now equals local main SHA (d36427c)
+5. Confirm the tip commit message on upstream is the marketplace catalog commit
+6. Restore DIRECTIVE.txt to exactly these two lines:
 This file was used during development only and carries no active instructions.
 It is not part of the portfolio content.
+7. Commit the restored DIRECTIVE.txt with message: "Restore development directive"
+8. Push the commit to both origin and upstream
+9. Final check: fetch upstream and confirm HEAD matches d36427c, all case directories exist, and working tree is clean
+10. If all checks pass, hard stop
+11. If any check fails, report the exact failure and hard stop without further changes
+
+Success criteria
+- upstream/main points to d36427c
+- DIRECTIVE.txt contains only the original two-line notice
+- No content changes outside the pure history transfer and directive restoration
+- Operation complete
