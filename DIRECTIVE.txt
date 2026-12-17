@@ -186,4 +186,4 @@ Success criteria
 - The two commits created by this directive exist at the tip of main
 - DIRECTIVE.txt contains only the original two-line notice
 - No other files or history altered
-- Operation complete
+- Operation complete.
