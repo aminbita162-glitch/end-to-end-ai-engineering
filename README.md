@@ -54,6 +54,8 @@ The atlas above maps 13 systems into four capability categories. Solid lines rep
 | 11 | [Büro Assistant](./cases/11-buro-assistant/) | [case](./cases/11-buro-assistant/engineering-evidence.md) | 1.0.0 · Phase 9 closed · self-hosted · not SaaS · payment not live | [GitHub](https://github.com/aminbita162-glitch/buro-assistant) `893db18` | R1 · No CI · 856 tests |
 | 12 | [Patch-Auri](./cases/12-patch-auri/) | [case](./cases/12-patch-auri/engineering-evidence.md) | Non-medical informational NFC/color-guidance prototype | [GitHub](https://github.com/aminbita162-glitch/patch-auri) `93ea219` | R1 · No CI · No tests |
 | 13 | [Azimi Innovation Lab Website](./cases/13-azimi-innovation-lab-website/) | [case](./cases/13-azimi-innovation-lab-website/engineering-evidence.md) | Live public site | [Vercel](https://azimi-innovation-lab-website.vercel.app/) | R0 · No source repo |
+| 14 | Evidence-Grounded Control Tower | — | Portfolio candidate — not production-ready | [GitHub](https://github.com/aminbita162-glitch/evidence-grounded-control-tower) | R0 |
+| 15 | Deterministic Voice Execution Core | — | Portfolio candidate — not production-ready | [GitHub](https://github.com/aminbita162-glitch/Deterministic-Voice-Execution-Core) | R0 |
 
 **Source SHAs** are default-branch HEAD observed 2026-10-17. Full SHAs in [`docs/evidence/source-inventory.csv`](./docs/evidence/source-inventory.csv). **Evidence maturity** (R0–R5) defined in [`docs/evidence/schema.md`](./docs/evidence/schema.md).
 

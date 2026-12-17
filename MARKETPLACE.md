@@ -12,11 +12,11 @@ This catalog introduces the publications and agent skills produced alongside the
 
 ## At a Glance
 
-| Shelf | Items | Access |
-|-------|-------|--------|
-| [Reference publications](#1-reference-publications) | 6 | Paid |
-| [Agent skills](#2-agent-skills) | 8 | Paid |
-| [Free listings](#3-free-listings) | 6 | Free |
+| Library | Items | Access |
+|---------|-------|--------|
+| [Library: Alinme](#library-alinme) | 10 | 4 Paid · 6 Free |
+| [Library: Gumroad](#library-gumroad) | 6 | Paid |
+| [Library: Agensi](#library-agensi) | 4 | Paid |
 
 **Platforms:** [Gumroad — Amin Azimi](https://azimilab.gumroad.com/) · [Alinme — Amin Azimi](https://www.alinme.com/amin-azimi) · Agensi (skill listings are linked per entry)
 
@@ -29,7 +29,89 @@ This catalog introduces the publications and agent skills produced alongside the
 
 ---
 
-## 1. Reference Publications
+## Library: Alinme
+
+### Agent Skills
+
+Skills are packaged instructions that give an AI assistant a defined, repeatable review or design procedure. Each skill below returns structured output of a fixed shape. The skill sources are not published in this repository.
+
+| # | Skill | Function | Listed on |
+|---|-------|----------|-----------|
+| 2.1 | [Agentic System Reviewer](#21-agentic-system-reviewer) | Severity-ranked review of agent systems | Alinme |
+| 2.2 | [Senior Code Reviewer](#22-senior-code-reviewer) | Principal-level code review | Alinme · Agensi |
+| 2.3 | [Reliability & Failure Semantics Reviewer](#23-reliability--failure-semantics-reviewer) | Reliability and failure-handling review | Alinme · Agensi |
+| 2.4 | [Agentic Workflow Builder](#24-agentic-workflow-builder) | Design-only workflow specifications | Alinme · Agensi |
+| 2.5 | [Agent Audit Trail Reviewer](#25-agent-audit-trail-reviewer) | Grades audit logs as evidence | Agensi |
+| 2.6 | [Agent Evidence Control Card Writer](#26-agent-evidence-control-card-writer) | One-page evidence control cards | — |
+| 2.7 | [Agent Human Oversight Auditor](#27-agent-human-oversight-auditor) | Audits approval and oversight mechanisms | — |
+| 2.8 | [Agent Auditor Question Bank](#28-agent-auditor-question-bank) | Audit-preparation question sets | — |
+
+**Review-skill output contract (2.1 – 2.3):** findings ranked Critical, High, Medium or Low, each with evidence, impact and a required fix, closing with a PASS, CONDITIONAL or FAIL verdict.
+
+### 2.1 Agentic System Reviewer
+
+| | |
+|---|---|
+| **Listed as** | Alinme: *Agentic System Reviewer* |
+| **Audience** | Senior engineers and architects who need structured, evidence-backed findings |
+| **Access** | Paid |
+| **Links** | [Alinme](https://www.alinme.com/marketplace/agentic-system-reviewer) |
+
+**Is:** A principal-engineer-level review of agentic systems, multi-agent workflows, tool contracts and reliability designs, covering system boundaries, tool selection and contracts, state management, failure modes, human gates and governance.
+
+**Is not:** A praise or narrative-feedback tool; it outputs severity-ranked findings only.
+
+### 2.6 Agent Evidence Control Card Writer
+
+| | |
+|---|---|
+| **Listed as** | No public listing link is published for this skill |
+| **Companion to** | [Agent Assurance Evidence Kit](#15-agent-assurance-evidence-kit) |
+
+**Is:** A skill that writes a one-page evidence control card for a single control in an AI agent system (an approval gate, a log, a limit, a redaction rule, an erasure routine or a kill switch). The card links the control to the record it emits, the strength grade of that record and a check an outside reviewer can run to verify it. Statements are labeled observed, documented or assumed.
+
+**Is not:** Legal advice, a certification, or a determination of compliance with any law or standard.
+
+### 2.7 Agent Human Oversight Auditor
+
+| | |
+|---|---|
+| **Listed as** | No public listing link is published for this skill |
+| **Companion to** | [Agent Assurance Evidence Kit](#15-agent-assurance-evidence-kit) |
+
+**Is:** An audit of the human approval and oversight mechanism of an agent that proposes actions and a person approves them. It checks whether approvals are bound to exact content, to a named approver and to a time limit, whether every execution path passes the gate, whether rubber-stamping can be measured, and whether the system can be stopped.
+
+**Is not:** Legal advice or a certification. Its rubber-stamping measures are behavioral signals, not proof of awareness.
+
+### 2.8 Agent Auditor Question Bank
+
+| | |
+|---|---|
+| **Listed as** | No public listing link is published for this skill |
+| **Companion to** | [Agent Assurance Evidence Kit](#15-agent-assurance-evidence-kit) |
+
+**Is:** A skill that generates a tailored set of questions an auditor, customer security team or regulator is likely to ask about an agent system, in seven families. Each question comes with the evidence that should answer it, a strong answer, a weak answer and a red flag, plus a readiness rating per answer.
+
+**Is not:** Legal advice, a certification, or a prediction of an audit outcome.
+
+### Free Listings
+
+Portfolio systems also listed on Alinme at no charge. Each links to its case in this repository, where the evidence-based status is defined.
+
+| Alinme listing | Portfolio case | Access |
+|----------------|----------------|--------|
+| [End-to-End AI Engineering Portfolio](https://www.alinme.com/marketplace/end-to-end-ai-engineering-portfolio) | This repository | Free |
+| [Aegis Agent – Autonomous Digital Twin & AI System Architecture](https://www.alinme.com/marketplace/aegis-agent-autonomous-digital-twin-ai-system-architecture) | [02 Aegis Agent](./cases/02-aegis-agent/) | Free |
+| [Ailora – System Qualification Record (Candidate)](https://www.alinme.com/marketplace/ailora-system-qualification-record-candidate) | [01 AILORA](./cases/01-ailora/) | Free |
+| [Enterprise Supply Chain Optimization & AI Platform (IBM Bob Challenge 2026)](https://www.alinme.com/marketplace/enterprise-supply-chain-optimization-ai-platform-ibm-bob-challenge-2026) | [03 IBM Supply Chain](./cases/03-supply-chain-challenge-ibm-2026/) | Free |
+| [AlinaMatrix Enterprise](https://www.alinme.com/marketplace/alinamatrix-enterprise) | [04 AlinaMatrix Enterprise](./cases/04-alina-matrix-enterprise/) | Free |
+| [Kian Trading Intelligence](https://www.alinme.com/marketplace/kian-trading-intelligence) | [05 Kian Trading Intelligence](./cases/05-kian-trading-intelligence/) | Free |
+
+Where a platform listing describes a system in different terms, the status stated in the corresponding case file governs. This portfolio describes a system as production-ready only when implementation, tests, deployment, security and operational evidence exist.
+
+---
+
+## Library: Gumroad
 
 Documents authored for senior and principal engineers who design, review or operate production AI agent systems. Documents are reference material: decision tables, checklists, protocols, failure modes and patterns.
 
@@ -139,35 +221,8 @@ Documents authored for senior and principal engineers who design, review or oper
 
 ---
 
-## 2. Agent Skills
+## Library: Agensi
 
-Skills are packaged instructions that give an AI assistant a defined, repeatable review or design procedure. Each skill below returns structured output of a fixed shape. The skill sources are not published in this repository.
-
-| # | Skill | Function | Listed on |
-|---|-------|----------|-----------|
-| 2.1 | [Agentic System Reviewer](#21-agentic-system-reviewer) | Severity-ranked review of agent systems | Alinme |
-| 2.2 | [Senior Code Reviewer](#22-senior-code-reviewer) | Principal-level code review | Alinme · Agensi |
-| 2.3 | [Reliability & Failure Semantics Reviewer](#23-reliability--failure-semantics-reviewer) | Reliability and failure-handling review | Alinme · Agensi |
-| 2.4 | [Agentic Workflow Builder](#24-agentic-workflow-builder) | Design-only workflow specifications | Alinme · Agensi |
-| 2.5 | [Agent Audit Trail Reviewer](#25-agent-audit-trail-reviewer) | Grades audit logs as evidence | Agensi |
-| 2.6 | [Agent Evidence Control Card Writer](#26-agent-evidence-control-card-writer) | One-page evidence control cards | — |
-| 2.7 | [Agent Human Oversight Auditor](#27-agent-human-oversight-auditor) | Audits approval and oversight mechanisms | — |
-| 2.8 | [Agent Auditor Question Bank](#28-agent-auditor-question-bank) | Audit-preparation question sets | — |
-
-**Review-skill output contract (2.1 – 2.3):** findings ranked Critical, High, Medium or Low, each with evidence, impact and a required fix, closing with a PASS, CONDITIONAL or FAIL verdict.
-
-### 2.1 Agentic System Reviewer
-
-| | |
-|---|---|
-| **Listed as** | Alinme: *Agentic System Reviewer* |
-| **Audience** | Senior engineers and architects who need structured, evidence-backed findings |
-| **Access** | Paid |
-| **Links** | [Alinme](https://www.alinme.com/marketplace/agentic-system-reviewer) |
-
-**Is:** A principal-engineer-level review of agentic systems, multi-agent workflows, tool contracts and reliability designs, covering system boundaries, tool selection and contracts, state management, failure modes, human gates and governance.
-
-**Is not:** A praise or narrative-feedback tool; it outputs severity-ranked findings only.
 
 ### 2.2 Senior Code Reviewer
 
@@ -221,59 +276,9 @@ Skills are packaged instructions that give an AI assistant a defined, repeatable
 
 **Is not:** Legal advice or a certification. It cannot verify physical storage security, and it is limited to the logs, schemas, code or architecture descriptions supplied in the session.
 
-### 2.6 Agent Evidence Control Card Writer
-
-| | |
-|---|---|
-| **Listed as** | No public listing link is published for this skill |
-| **Companion to** | [Agent Assurance Evidence Kit](#15-agent-assurance-evidence-kit) |
-
-**Is:** A skill that writes a one-page evidence control card for a single control in an AI agent system (an approval gate, a log, a limit, a redaction rule, an erasure routine or a kill switch). The card links the control to the record it emits, the strength grade of that record and a check an outside reviewer can run to verify it. Statements are labeled observed, documented or assumed.
-
-**Is not:** Legal advice, a certification, or a determination of compliance with any law or standard.
-
-### 2.7 Agent Human Oversight Auditor
-
-| | |
-|---|---|
-| **Listed as** | No public listing link is published for this skill |
-| **Companion to** | [Agent Assurance Evidence Kit](#15-agent-assurance-evidence-kit) |
-
-**Is:** An audit of the human approval and oversight mechanism of an agent that proposes actions and a person approves them. It checks whether approvals are bound to exact content, to a named approver and to a time limit, whether every execution path passes the gate, whether rubber-stamping can be measured, and whether the system can be stopped.
-
-**Is not:** Legal advice or a certification. Its rubber-stamping measures are behavioral signals, not proof of awareness.
-
-### 2.8 Agent Auditor Question Bank
-
-| | |
-|---|---|
-| **Listed as** | No public listing link is published for this skill |
-| **Companion to** | [Agent Assurance Evidence Kit](#15-agent-assurance-evidence-kit) |
-
-**Is:** A skill that generates a tailored set of questions an auditor, customer security team or regulator is likely to ask about an agent system, in seven families. Each question comes with the evidence that should answer it, a strong answer, a weak answer and a red flag, plus a readiness rating per answer.
-
-**Is not:** Legal advice, a certification, or a prediction of an audit outcome.
-
 ---
 
-## 3. Free Listings
-
-Portfolio systems also listed on Alinme at no charge. Each links to its case in this repository, where the evidence-based status is defined.
-
-| Alinme listing | Portfolio case | Access |
-|----------------|----------------|--------|
-| [End-to-End AI Engineering Portfolio](https://www.alinme.com/marketplace/end-to-end-ai-engineering-portfolio) | This repository | Free |
-| [Aegis Agent – Autonomous Digital Twin & AI System Architecture](https://www.alinme.com/marketplace/aegis-agent-autonomous-digital-twin-ai-system-architecture) | [02 Aegis Agent](./cases/02-aegis-agent/) | Free |
-| [Ailora – System Qualification Record (Candidate)](https://www.alinme.com/marketplace/ailora-system-qualification-record-candidate) | [01 AILORA](./cases/01-ailora/) | Free |
-| [Enterprise Supply Chain Optimization & AI Platform (IBM Bob Challenge 2026)](https://www.alinme.com/marketplace/enterprise-supply-chain-optimization-ai-platform-ibm-bob-challenge-2026) | [03 IBM Supply Chain](./cases/03-supply-chain-challenge-ibm-2026/) | Free |
-| [AlinaMatrix Enterprise](https://www.alinme.com/marketplace/alinamatrix-enterprise) | [04 AlinaMatrix Enterprise](./cases/04-alina-matrix-enterprise/) | Free |
-| [Kian Trading Intelligence](https://www.alinme.com/marketplace/kian-trading-intelligence) | [05 Kian Trading Intelligence](./cases/05-kian-trading-intelligence/) | Free |
-
-Where a platform listing describes a system in different terms, the status stated in the corresponding case file governs. This portfolio describes a system as production-ready only when implementation, tests, deployment, security and operational evidence exist.
-
----
-
-## 4. Scope and Integrity
+## Scope and Integrity
 
 - **Not stored here.** No publication text, PDF, prompt, skill source or reference code is published in this repository. Only descriptions, scope boundaries and listing links appear.
 - **Authored material.** Publications and skills are authored professional work. None is an independent certification, audit report or endorsement by any standards body, regulator, platform or reviewed organization.
@@ -283,7 +288,7 @@ Where a platform listing describes a system in different terms, the status state
 
 ---
 
-## 5. Verification Notes
+## Verification Notes
 
 | Item | Method | Class |
 |------|--------|-------|
