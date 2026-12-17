@@ -14,12 +14,12 @@
 
 This is an evidence-first engineering portfolio. Every claim traces to source code, a pinned SHA, or an explicit "Not independently verified" statement. No system is described as production-ready unless implementation, tests, deployment, security, and operational evidence all exist.
 
-**Navigation path (any of 13 cases in 2 clicks):**
-1. Scan the [Systems Map](#engineering-atlas) below or the [case table](#all-13-systems).
+**Navigation path (any of 15 cases in 2 clicks):**
+1. Scan the [Systems Map](#engineering-atlas) below or the [case table](#all-15-systems).
 2. Follow a case link to `./cases/<NN>/README.md` and `./cases/<NN>/engineering-evidence.md`.
 3. Cross-reference evidence IDs (`EVD-NN-NNN`) in [`docs/evidence/central-index.md`](./docs/evidence/central-index.md).
 
-**Evidence layers:** [`docs/evidence/`](./docs/evidence/) — claims, source inventory, verification status, source traceability notes, provenance rules. [`docs/engineering/`](./docs/engineering/) — cross-project architecture and engineering synthesis. [`cases/`](./cases/) — per-project engineering evidence with architecture, decisions, and gaps. [`reviews/`](./reviews/) and [`courses/`](./courses/) — authored technical evaluations and teaching materials (outside the 13 project nodes). [`MARKETPLACE.md`](./MARKETPLACE.md) — catalog of authored publications and agent skills with listing links; no product content is stored in this repository.
+**Evidence layers:** [`docs/evidence/`](./docs/evidence/) — claims, source inventory, verification status, source traceability notes, provenance rules. [`docs/engineering/`](./docs/engineering/) — cross-project architecture and engineering synthesis. [`cases/`](./cases/) — per-project engineering evidence with architecture, decisions, and gaps. [`reviews/`](./reviews/) and [`courses/`](./courses/) — authored technical evaluations and teaching materials (outside the 15 project nodes). [`MARKETPLACE.md`](./MARKETPLACE.md) — catalog of authored publications and agent skills with listing links; no product content is stored in this repository.
 
 **Independence:** Source/documentation observations only; no independent reproduction claimed.
 
@@ -29,15 +29,15 @@ This is an evidence-first engineering portfolio. Every claim traces to source co
 
 ## Engineering Atlas
 
-![Engineering Atlas — 13-node systems map showing all 13 projects grouped by capability category, with observed and analytical relationships, honest status, and material limitations.](./assets/atlas.svg)
+![Engineering Atlas — 13-node systems map showing systems 01–13 grouped by capability category, with observed and analytical relationships, honest status, and material limitations.](./assets/atlas.svg)
 
-The atlas above maps 13 systems into four capability categories. Solid lines represent observed relationships (shared patterns confirmed in source). Dashed lines represent analytical comparisons — not verified integrations. Amber text marks material limitations and honest gaps. Each node links to its case directory in the table below.
+The atlas above maps systems 01–13 into four capability categories. Solid lines represent observed relationships (shared patterns confirmed in source). Dashed lines represent analytical comparisons — not verified integrations. Amber text marks material limitations and honest gaps. Each node links to its case directory in the table below.
 
 **Design tokens:** Deep navy `#071321` · Muted cyan `#48C7D9` · Steel blue `#7093C3` · Off-white `#E8F0F5` · Cool slate `#9DAFBE` · Amber `#E3AD57`.
 
 ---
 
-## All 13 Systems
+## All 15 Systems
 
 | # | System | Case | Status | Source | Evidence |
 |---|--------|------|--------|--------|----------|
@@ -226,7 +226,7 @@ Architecture decisions are documented per case in `engineering-evidence.md` file
 
 The portfolio does not execute source-project code, CI, or tests. A source repo link is not a successful test. A challenge affiliation is not endorsement. A public URL is not proof of production readiness.
 
-**Cross-project synthesis:** [`docs/engineering/cross-project-architecture.md`](./docs/engineering/cross-project-architecture.md) synthesizes 12 cross-cutting engineering themes across all 13 projects — multi-agent orchestration, tenant isolation, deterministic vs live model separation, audit/provenance, human approval gates, security/trust boundaries, CI/testing maturity, observability, domain safety, failure handling, data flow, and AI evaluation. It identifies genuine common patterns and real architectural differences, not an invented uniform platform. 7 cross-project gaps (XGAP-01..07) are documented.
+**Cross-project synthesis:** [`docs/engineering/cross-project-architecture.md`](./docs/engineering/cross-project-architecture.md) synthesizes 12 cross-cutting engineering themes across the original 13 projects — multi-agent orchestration, tenant isolation, deterministic vs live model separation, audit/provenance, human approval gates, security/trust boundaries, CI/testing maturity, observability, domain safety, failure handling, data flow, and AI evaluation. It identifies genuine common patterns and real architectural differences, not an invented uniform platform. 7 cross-project gaps (XGAP-01..07) are documented.
 
 ---
 
@@ -269,7 +269,7 @@ Agent governance is a cross-cutting concern across multiple projects:
 
 **Reproducibility ladder (R0–R5):** No project has reached R3 (independent clean-room reproduction) or higher. R2 is the highest achieved — PRJ-01 (AILORA) has a qualifying CI run artifact linked at SHA `9571b168`. All others are R1 (source inspected at pinned SHA) or R0 (no source artifact).
 
-**CI coverage:** 5 of 13 projects have CI. Of those, 2 have failing CI at HEAD. PRJ-10 (Restaurant) has the most systematic test file structure outside the flagship cases but CI scope is smoke-only (4 of 43 tests).
+**CI coverage:** 5 of the 13 observed projects have CI. Of those, 2 have failing CI at HEAD. PRJ-10 (Restaurant) has the most systematic test file structure outside the flagship cases but CI scope is smoke-only (4 of 43 tests).
 
 **Test integrity:** No unexecuted test is described as passing. Test counts marked REPORTED have not been independently re-counted unless explicitly stated (PRJ-11: 856 by static source count — but not independently executed).
 
@@ -285,7 +285,7 @@ Agent governance is a cross-cutting concern across multiple projects:
 
 See [`courses/senior-agentic-systems/README.md`](./courses/senior-agentic-systems/README.md) and [`courses/understanding-ai-generated-code/README.md`](./courses/understanding-ai-generated-code/README.md) for session-level indexes.
 
-**[`projects/`](./projects/)** — Five inherited engineering assets predating the evidence-first methodology. Two contain real implementations (01-ai-product-engineering, 02-ai-assistant-project) that are distinct from the 13 canonical cases; three are standards/framework documents or placeholder skeletons (03, 04, 05). All preserved as-is — see [`projects/README.md`](./projects/README.md) for provenance, duplication, and relevance assessment.
+**[`projects/`](./projects/)** — Five inherited engineering assets predating the evidence-first methodology. Two contain real implementations (01-ai-product-engineering, 02-ai-assistant-project) that are distinct from the 15 canonical cases; three are standards/framework documents or placeholder skeletons (03, 04, 05). All preserved as-is — see [`projects/README.md`](./projects/README.md) for provenance, duplication, and relevance assessment.
 
 ---
 
@@ -293,13 +293,13 @@ See [`courses/senior-agentic-systems/README.md`](./courses/senior-agentic-system
 
 ![Marketplace — Publications and Agent Skills](./assets/marketplace.svg)
 
-Alongside the 13 systems, the portfolio catalogs the authored publications and agent skills produced by Azimi Innovation Lab: what each one is, what it is not, who it is for, and where it is listed. This repository stores descriptions and listing links only. **No publication text, prompt, skill source or reference code is published here.**
+Alongside the 15 systems, the portfolio catalogs the authored publications and agent skills produced by Azimi Innovation Lab: what each one is, what it is not, who it is for, and where it is listed. This repository stores descriptions and listing links only. **No publication text, prompt, skill source or reference code is published here.**
 
-| Shelf | Items | Access |
-|-------|-------|--------|
-| Reference publications | 6 | Paid |
-| Agent skills | 8 | Paid |
-| Free listings | 6 | Free |
+| Library | Items | Access |
+|---------|-------|--------|
+| [Library: Alinme](./MARKETPLACE.md#library-alinme) | 10 | 4 Paid · 6 Free |
+| [Library: Gumroad](./MARKETPLACE.md#library-gumroad) | 6 | Paid |
+| [Library: Agensi](./MARKETPLACE.md#library-agensi) | 4 | Paid |
 
 **Reference publications**
 
@@ -362,7 +362,7 @@ Alongside the 13 systems, the portfolio catalogs the authored publications and a
 
 ## Portfolio Navigation
 
-**5-minute review:** Read the [Systems Map](#engineering-atlas) and the [case table](#all-13-systems). Check the status column. Follow a project row to its case link.
+**5-minute review:** Read the [Systems Map](#engineering-atlas) and the [case table](#all-15-systems). Check the status column. Follow a project row to its case link.
 
 **15-minute review:** Read the [Flagship Deep Dives](#flagship-deep-dives) for AILORA, Aegis, and IBM. Check the [Capability Matrix](#cross-system-capability-matrix) for cross-cutting patterns. Follow evidence IDs in [`docs/evidence/central-index.md`](./docs/evidence/central-index.md).
 
@@ -378,7 +378,7 @@ Alongside the 13 systems, the portfolio catalogs the authored publications and a
 
 **Last evidence review:** 2026-10-17/18.
 
-**Method:** Read-only GitHub API + raw content fetch + local clone inspection for PRJ-06. No source code executed. No source repositories modified. All 13 source projects remain read-only.
+**Method:** Read-only GitHub API + raw content fetch + local clone inspection for PRJ-06. No source code executed. No source repositories modified. All 15 source projects remain read-only.
 
 **Independence:** Source/documentation observations only; no independent reproduction claimed.
 
