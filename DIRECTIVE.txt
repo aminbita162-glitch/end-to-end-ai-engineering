@@ -1,189 +1,59 @@
-DIRECTIVE: Create three independent libraries and extend the marketplace catalog
+DIRECTIVE.txt — FINAL EXECUTION PACKAGE
+Repository: https://github.com/aminbita162-glitch/end-to-end-ai-engineering
+Date: 2026-12-18
 
-Objective
-Restructure MARKETPLACE.md into three independent libraries (Alinme, Gumroad, Agensi). Add all newly verified public listings to their respective libraries with full professional descriptions. Add two systems to the systems index table in README.md. No other files or content may be created or altered except DIRECTIVE.txt in the final restore steps. Every new entry must be complete, precise, and consistent with existing catalog standards.
+ROLE AND STRICT BOUNDARIES
+You are the development agent. You must open every public listing link, read the page content, and write a precise 150–200 word professional engineering description for each one. You do not invent content that is not supported by the page. You do not skip any link. You do not stop until every listing is complete.
 
-Current state (verified)
-- Repository: azimilab2025-ai/end-to-end-ai-engineering
-- Branch: main
-- Working tree must be clean before any change
-- Only MARKETPLACE.md and README.md may be modified during the catalog update
-- DIRECTIVE.txt may be restored only in steps 7 and 8
+GOAL
+Fully populate MARKETPLACE.md with the Alinme and Agensi libraries. Under every public link write a precise 150–200 word professional description extracted from the live page. Update all “At a Glance” counts. Update README.md with a high-value marketplace guidance section. Commit cleanly, push, verify, restore this DIRECTIVE.txt, and hard stop.
 
-Rules
-- Execute only the steps listed below
-- Do not create, delete, rename or modify any file other than MARKETPLACE.md and README.md during steps 1–6
-- Exception: DIRECTIVE.txt may be restored and committed only in steps 7 and 8
-- Do not invent titles, links, categories or status claims
-- You are permitted to extract factual content from the public product pages to write the 200–250 word description
-- Do not invent capabilities, claims, or limitations that are not present on the public page
-- Do not edit or delete any existing line in MARKETPLACE.md or README.md except where an insertion point is explicitly defined below
-- Forbidden commands: git push --force, git reset --hard, git rebase, git commit --amend, any history rewrite
-- Commit messages must be clean and contain no agent or personal references
-- After final verification, restore DIRECTIVE.txt to exactly these two lines:
-This file is used during development only and carries no active instructions.
-It is not part of the portfolio content.
-- On any failure: report the step number, exact error, and working-tree status, then hard stop with no further commits or pushes
-- Before starting, read this entire file and confirm your understanding of the rules and steps
-- After each major step, commit the changes and report the commit hash
+DESCRIPTION STANDARD (MANDATORY FOR EVERY ENTRY)
+Every description must contain:
+- What the material is
+- Who it is for
+- What problem it solves
+- Explicit “Is not” boundary
+- Where and how it is used
+Length: 150–200 words. Tone: precise, professional, evidence-first. Base the text only on the content of the page you open.
 
-Library structure (create these three top-level sections in MARKETPLACE.md)
-## Library: Alinme
-## Library: Gumroad
-## Library: Agensi
+ALINME LINKS (OPEN EACH ONE AND WRITE THE DESCRIPTION)
+https://www.alinme.com/marketplace/decision-integrity-replay-pack
+https://www.alinme.com/marketplace/agent-authorization-budget-control-pack
+https://www.alinme.com/marketplace/evidence-grounding-validator
+https://www.alinme.com/marketplace/evidence-ledger-auditor
+https://www.alinme.com/marketplace/agent-limits-and-degradation-reviewer
+https://www.alinme.com/marketplace/orbital-evidence-chain-pack
+https://www.alinme.com/marketplace/mode-boundary-guard
+https://www.alinme.com/marketplace/prompt-library-governance-reviewer
+https://www.alinme.com/marketplace/production-agent-systems-engineering-package
+https://www.alinme.com/marketplace/senior-ai-prompt-systems-for-engineers-1000-prompts
+https://www.alinme.com/marketplace/tool-contract-patterns-for-production-agents
+https://www.alinme.com/marketplace/agentic-systems-implementation-course-package
+https://www.alinme.com/marketplace/attention-mechanism
+https://www.alinme.com/marketplace/agentic-system-design-playbook
+(Continue with every remaining Alinme public listing. Open each link, extract, and write the full description.)
 
-Card format (use exactly under the appropriate library)
-### Title
-**Listed as** Title  
-**Links** [Platform](url)  
-**Domain:** one of Evidence & Assurance | Deterministic Systems | Governance | Trade Intelligence | Voice & Execution | Other  
-**Description:**  
-[200–250 words of professional engineering description extracted and condensed from the public listing. Cover: what the material is, who it is for, what problems it addresses, what the purchaser receives, and what it is not. Maintain the tone and precision of existing entries in MARKETPLACE.md.]
+AGENSI LINKS (OPEN EACH ONE AND WRITE THE DESCRIPTION)
+(Insert the 13 Agensi links here. Open each one and write the full 150–200 word description.)
 
-Steps
-1. Confirm branch is main and working tree is clean. Report status.
-2. Restructure MARKETPLACE.md into the three libraries above. Move existing entries into their correct library. Append the new entries below in the exact order listed, under the correct library, using the card format.
+EXACT WORK SEQUENCE
 
-Agensi (13 new):
-- Azimi Enterprise AI Intelligence & Assurance Suite — https://www.agensi.io/skills/azimi-enterprise-ai-intelligence-assurance-suite
-- Azimi Global Trade Logistics Intelligence Suite — https://www.agensi.io/skills/azimi-global-trade-logistics-intelligence-suite
-- Azimi AI Governance Engineering Assurance Suite — https://www.agensi.io/skills/azimi-ai-governance-engineering-assurance-suite
-- Azimi Evidence Decision Assurance Suite — https://www.agensi.io/skills/azimi-evidence-decision-assurance-suite
-- Evidence Grounding Validator — https://www.agensi.io/skills/evidence-grounding-validator
-- Evidence Ledger Auditor — https://www.agensi.io/skills/evidence-ledger-auditor
-- AI System Review Skills Pack — https://www.agensi.io/skills/ai-system-review-skills-pack
-- Agent Standards Evidence Mapper — https://www.agensi.io/skills/agent-standards-evidence-mapper
-- Agent Limits and Degradation Reviewer — https://www.agensi.io/skills/agent-limits-and-degradation-reviewer
-- Agent Input Trust Reviewer — https://www.agensi.io/skills/agent-input-trust-reviewer
-- Agent Change Governance Reviewer — https://www.agensi.io/skills/agent-change-governance-reviewer
-- Agent Access and Data Auditor — https://www.agensi.io/skills/agent-access-and-data-auditor
-- Agent Auditor Question Bank — https://www.agensi.io/skills/agent-auditor-question-bank
+1. Ensure clean working tree (except this file).
+2. Read current MARKETPLACE.md and README.md.
+3. For every Alinme link above, open the page, write the 150–200 word description according to the standard, and insert the complete card under the Alinme library section.
+4. For every Agensi link, open the page, write the description, and insert the complete card under the Agensi library section.
+5. Update every “At a Glance” number to the exact new totals.
+6. In README.md add or update a clear Marketplace section that explains the living evidence-first catalog, independent libraries, and the presence of precise boundary descriptions under every listing.
+7. Commit only MARKETPLACE.md, README.md and this DIRECTIVE.txt with message:
+   docs: insert complete Alinme and Agensi professional descriptions and update marketplace counts
+8. Push to origin main. No force push.
+9. Verify counts, format and clean tree.
+10. Restore this DIRECTIVE.txt to its prior content.
+11. Hard stop and report final counts and commit hash.
 
-Alinme (all verified public links):
-- https://www.alinme.com/marketplace/observability-chaos-recovery-pack
-- https://www.alinme.com/marketplace/independent-risk-safety-core-pack
-- https://www.alinme.com/marketplace/identity-isolation-defense-pack
-- https://www.alinme.com/marketplace/four-agent-intelligence-orchestration-pack
-- https://www.alinme.com/marketplace/financial-ledger-policy-wijn
-- https://www.alinme.com/marketplace/financial-mining-boundary-reference
-- https://www.alinme.com/marketplace/decision-integrity-replay-pack
-- https://www.alinme.com/marketplace/agent-authorization-budget-control-pack
-- https://www.alinme.com/marketplace/token-budget-governor
-- https://www.alinme.com/marketplace/signed-risk-token-issuer-verifier
-- https://www.alinme.com/marketplace/schema-first-event-bus-contract
-- https://www.alinme.com/marketplace/payment-tier-guard
-- https://www.alinme.com/marketplace/multi-tenant-identity-isolation
-- https://www.alinme.com/marketplace/mode-boundary-guard
-- https://www.alinme.com/marketplace/mining-profitability-boundary
-- https://www.alinme.com/marketplace/market-data-quarantine
-- https://www.alinme.com/marketplace/kill-plane-emergency-stop
-- https://www.alinme.com/marketplace/independent-risk-safety-kernel
-- https://www.alinme.com/marketplace/human-authority-gate
-- https://www.alinme.com/marketplace/graduated-autonomy-controller
-- https://www.alinme.com/marketplace/financial-ledger-policy
-- https://www.alinme.com/marketplace/evidence-observability-trail
-- https://www.alinme.com/marketplace/decision-replay-auditor-o7ux
-- https://www.alinme.com/marketplace/compliance-eligibility-gate
-- https://www.alinme.com/marketplace/chaos-pitr-recovery-drill
-- https://www.alinme.com/marketplace/adversarial-admission-gate
-- https://www.alinme.com/marketplace/agent-action-authorization-guard
-- https://www.alinme.com/marketplace/uncertainty-abstention-gate
-- https://www.alinme.com/marketplace/orbital-evidence-chain-pack
-- https://www.alinme.com/marketplace/physics-first-advisory-boundary-pack
-- https://www.alinme.com/marketplace/explainable-decision-workflow
-- https://www.alinme.com/marketplace/jwt-rbac-reference-pattern
-- https://www.alinme.com/marketplace/layered-fastapi-service-pattern
-- https://www.alinme.com/marketplace/zero-token-deterministic-grammar
-- https://www.alinme.com/marketplace/offline-merkle-verification
-- https://www.alinme.com/marketplace/staged-release-controls
-- https://www.alinme.com/marketplace/short-ttl-evidence-encryption
-- https://www.alinme.com/marketplace/telephony-anti-corruption-layer
-- https://www.alinme.com/marketplace/deterministic-memory-reconstruction
-- https://www.alinme.com/marketplace/chaos-mutation-testing-gates
-- https://www.alinme.com/marketplace/self-verifying-evidence-documentation
-- https://www.alinme.com/marketplace/voice-production-suite
-- https://www.alinme.com/marketplace/testing-release-hardening-suite
-- https://www.alinme.com/marketplace/full-deterministic-voice-execution-core
-- https://www.alinme.com/marketplace/evidence-audit-security-suite
-- https://www.alinme.com/marketplace/capability-token-idempotency
-- https://www.alinme.com/marketplace/deterministic-voice-confirmation
-- https://www.alinme.com/marketplace/hash-chained-evidence-ledger
-- https://www.alinme.com/marketplace/untrusted-extraction-boundary
-- https://www.alinme.com/marketplace/core-deterministic-kernel
-- https://www.alinme.com/marketplace/ailora-operational-duo
-- https://www.alinme.com/marketplace/landed-cost-estimator
-- https://www.alinme.com/marketplace/freight-invoice-auditor
-- https://www.alinme.com/marketplace/bonded-transit-checker
-- https://www.alinme.com/marketplace/regulation-change-radar
-- https://www.alinme.com/marketplace/customs-valuation-anomaly
-- https://www.alinme.com/marketplace/credential-sentinel
-- https://www.alinme.com/marketplace/sanctions-screening-reviewer
-- https://www.alinme.com/marketplace/logistics-charge-controller
-- https://www.alinme.com/marketplace/regulation-shock-simulator
-- https://www.alinme.com/marketplace/free-time-cost-shield
-- https://www.alinme.com/marketplace/classification-evidence-reviewer
-- https://www.alinme.com/marketplace/engineering-quality-gate-auditor
-- https://www.alinme.com/marketplace/statistical-calibration-auditor
-- https://www.alinme.com/marketplace/independent-constraint-verifier
-- https://www.alinme.com/marketplace/deterministic-calculation-auditor
-- https://www.alinme.com/marketplace/risk-control-intelligence
-- https://www.alinme.com/marketplace/source-provenance-validator
-- https://www.alinme.com/marketplace/multi-tenant-security-auditor
-- https://www.alinme.com/marketplace/agent-containment-guard
-- https://www.alinme.com/marketplace/ai-governance-report-generator
-- https://www.alinme.com/marketplace/ai-cost-token-governor
-- https://www.alinme.com/marketplace/bilingual-document-intelligence
-- https://www.alinme.com/marketplace/duplicate-document-shield
-- https://www.alinme.com/marketplace/document-consistency-graph
-- https://www.alinme.com/marketplace/verifiable-control-certificate
-- https://www.alinme.com/marketplace/decision-replay-auditor
-- https://www.alinme.com/marketplace/cryptographic-evidence-passport
-- https://www.alinme.com/marketplace/human-approval-gate
-- https://www.alinme.com/marketplace/evidence-grounded-decision-engine
-- https://www.alinme.com/marketplace/evidence-grounding-validator
-- https://www.alinme.com/marketplace/evidence-ledger-auditor
-- https://www.alinme.com/marketplace/public-claims-verifier
-- https://www.alinme.com/marketplace/prompt-library-governance-reviewer
-- https://www.alinme.com/marketplace/plan-then-execute-architecture-reviewer
-- https://www.alinme.com/marketplace/coding-agent-field-evaluator
-- https://www.alinme.com/marketplace/sponsored-research-critic
-- https://www.alinme.com/marketplace/evidence-grounded-rag-reviewer
-- https://www.alinme.com/marketplace/early-stage-ai-product-evaluator
-- https://www.alinme.com/marketplace/agent-standards-evidence-mapper
-- https://www.alinme.com/marketplace/agent-limits-and-degradation-reviewer
-- https://www.alinme.com/marketplace/agent-access-and-data-auditor
-- https://www.alinme.com/marketplace/agent-change-governance-reviewer
-- https://www.alinme.com/marketplace/agent-input-trust-reviewer
-- https://www.alinme.com/marketplace/agent-assurance-evidence-kit
-- https://www.alinme.com/marketplace/pagelm-architecture-evaluation
-- https://www.alinme.com/marketplace/ibm-bob-technical-evaluation
-- https://www.alinme.com/marketplace/tool-contract-patterns-for-production-agents
-- https://www.alinme.com/marketplace/agentic-systems-implementation-course-package
-- https://www.alinme.com/marketplace/agentic-system-reviewer
-- https://www.alinme.com/marketplace/senior-code-reviewer
-- https://www.alinme.com/marketplace/agentic-system-design-playbook
-- https://www.alinme.com/marketplace/agentic-workflow-builder
-- https://www.alinme.com/marketplace/senior-ai-prompt-systems-for-engineers-1000-prompts
-- https://www.alinme.com/marketplace/reliability-failure-semantics-reviewer
-- https://www.alinme.com/marketplace/production-agent-systems-engineering-package
+PROHIBITIONS
+Do not invent content not present on the page. Do not leave descriptions shorter than 150 words. Do not skip any link. Do not force-push. Do not leave the tree dirty.
 
-3. In README.md, locate the table whose heading is exactly "All 13 Systems". If the exact heading or table structure is not found, report the failure and hard stop. If found, append two new rows at the end:
-| 14 | Evidence-Grounded Control Tower | — | Portfolio candidate — not production-ready | [GitHub](https://github.com/aminbita162-glitch/evidence-grounded-control-tower) | R0 |
-| 15 | Deterministic Voice Execution Core | — | Portfolio candidate — not production-ready | [GitHub](https://github.com/aminbita162-glitch/Deterministic-Voice-Execution-Core) | R0 |
-
-4. Verify that only MARKETPLACE.md and README.md have changed. Report status.
-5. Commit with message: "docs: restructure marketplace into independent libraries and extend catalog"
-6. Push to origin main
-7. Restore DIRECTIVE.txt to the exact two-line form shown in Rules
-8. Commit with message: "Restore development directive"
-9. Push the restore commit
-10. Final check: working tree clean, the two commits created by this directive (step 5 and step 8) exist at the tip of main, report completion and hard stop with no additional commit
-
-Success criteria
-- Three independent libraries exist in MARKETPLACE.md
-- Only the supplied titles and public links appear as new entries
-- Each new entry contains a 200–250 word professional description
-- The two commits created by this directive exist at the tip of main
-- DIRECTIVE.txt contains only the original two-line notice
-- No other files or history altered
-- Operation complete.
+SUCCESS CRITERIA
+When MARKETPLACE.md is opened, every public listing has a complete 150–200 word professional description beneath it. README shows accurate counts and clear guidance. Git history is clean.
