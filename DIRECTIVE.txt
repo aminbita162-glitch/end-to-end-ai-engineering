@@ -3,7 +3,7 @@ Repository: https://github.com/aminbita162-glitch/end-to-end-ai-engineering
 Date: 2026-12-18
 
 ROLE AND STRICT BOUNDARIES
-You are the development agent. You must open every public listing link, read the page content, and write a precise 150–200 word professional engineering description for each one. You do not invent content that is not supported by the page. You do not skip any link. You do not stop until every listing is complete.
+You are the development agent. You must open every public listing link listed below, read the page content, and write a precise 150–200 word professional engineering description for each one. You do not invent content that is not supported by the page. You do not skip any link. You do not stop until every listing is complete.
 
 GOAL
 Fully populate MARKETPLACE.md with the Alinme and Agensi libraries. Under every public link write a precise 150–200 word professional description extracted from the live page. Update all “At a Glance” counts. Update README.md with a high-value marketplace guidance section. Commit cleanly, push, verify, restore this DIRECTIVE.txt, and hard stop.
@@ -18,24 +18,127 @@ Every description must contain:
 Length: 150–200 words. Tone: precise, professional, evidence-first. Base the text only on the content of the page you open.
 
 ALINME LINKS (OPEN EACH ONE AND WRITE THE DESCRIPTION)
+https://www.alinme.com/marketplace/observability-chaos-recovery-pack
+https://www.alinme.com/marketplace/independent-risk-safety-core-pack
+https://www.alinme.com/marketplace/identity-isolation-defense-pack
+https://www.alinme.com/marketplace/four-agent-intelligence-orchestration-pack
+https://www.alinme.com/marketplace/financial-ledger-policy-wijn
+https://www.alinme.com/marketplace/financial-mining-boundary-reference
 https://www.alinme.com/marketplace/decision-integrity-replay-pack
 https://www.alinme.com/marketplace/agent-authorization-budget-control-pack
+https://www.alinme.com/marketplace/token-budget-governor
+https://www.alinme.com/marketplace/signed-risk-token-issuer-verifier
+https://www.alinme.com/marketplace/schema-first-event-bus-contract
+https://www.alinme.com/marketplace/payment-tier-guard
+https://www.alinme.com/marketplace/multi-tenant-identity-isolation
+https://www.alinme.com/marketplace/mode-boundary-guard
+https://www.alinme.com/marketplace/mining-profitability-boundary
+https://www.alinme.com/marketplace/market-data-quarantine
+https://www.alinme.com/marketplace/kill-plane-emergency-stop
+https://www.alinme.com/marketplace/independent-risk-safety-kernel
+https://www.alinme.com/marketplace/human-authority-gate
+https://www.alinme.com/marketplace/graduated-autonomy-controller
+https://www.alinme.com/marketplace/financial-ledger-policy
+https://www.alinme.com/marketplace/evidence-observability-trail
+https://www.alinme.com/marketplace/decision-replay-auditor-o7ux
+https://www.alinme.com/marketplace/compliance-eligibility-gate
+https://www.alinme.com/marketplace/chaos-pitr-recovery-drill
+https://www.alinme.com/marketplace/adversarial-admission-gate
+https://www.alinme.com/marketplace/agent-action-authorization-guard
+https://www.alinme.com/marketplace/uncertainty-abstention-gate
+https://www.alinme.com/marketplace/orbital-evidence-chain-pack
+https://www.alinme.com/marketplace/physics-first-advisory-boundary-pack
+https://www.alinme.com/marketplace/explainable-decision-workflow
+https://www.alinme.com/marketplace/jwt-rbac-reference-pattern
+https://www.alinme.com/marketplace/layered-fastapi-service-pattern
+https://www.alinme.com/marketplace/zero-token-deterministic-grammar
+https://www.alinme.com/marketplace/offline-merkle-verification
+https://www.alinme.com/marketplace/staged-release-controls
+https://www.alinme.com/marketplace/short-ttl-evidence-encryption
+https://www.alinme.com/marketplace/telephony-anti-corruption-layer
+https://www.alinme.com/marketplace/deterministic-memory-reconstruction
+https://www.alinme.com/marketplace/chaos-mutation-testing-gates
+https://www.alinme.com/marketplace/self-verifying-evidence-documentation
+https://www.alinme.com/marketplace/voice-production-suite
+https://www.alinme.com/marketplace/testing-release-hardening-suite
+https://www.alinme.com/marketplace/full-deterministic-voice-execution-core
+https://www.alinme.com/marketplace/evidence-audit-security-suite
+https://www.alinme.com/marketplace/capability-token-idempotency
+https://www.alinme.com/marketplace/deterministic-voice-confirmation
+https://www.alinme.com/marketplace/hash-chained-evidence-ledger
+https://www.alinme.com/marketplace/untrusted-extraction-boundary
+https://www.alinme.com/marketplace/core-deterministic-kernel
+https://www.alinme.com/marketplace/ailora-operational-duo
+https://www.alinme.com/marketplace/landed-cost-estimator
+https://www.alinme.com/marketplace/freight-invoice-auditor
+https://www.alinme.com/marketplace/bonded-transit-checker
+https://www.alinme.com/marketplace/regulation-change-radar
+https://www.alinme.com/marketplace/customs-valuation-anomaly
+https://www.alinme.com/marketplace/credential-sentinel
+https://www.alinme.com/marketplace/sanctions-screening-reviewer
+https://www.alinme.com/marketplace/logistics-charge-controller
+https://www.alinme.com/marketplace/regulation-shock-simulator
+https://www.alinme.com/marketplace/free-time-cost-shield
+https://www.alinme.com/marketplace/classification-evidence-reviewer
+https://www.alinme.com/marketplace/engineering-quality-gate-auditor
+https://www.alinme.com/marketplace/statistical-calibration-auditor
+https://www.alinme.com/marketplace/independent-constraint-verifier
+https://www.alinme.com/marketplace/deterministic-calculation-auditor
+https://www.alinme.com/marketplace/risk-control-intelligence
+https://www.alinme.com/marketplace/source-provenance-validator
+https://www.alinme.com/marketplace/multi-tenant-security-auditor
+https://www.alinme.com/marketplace/agent-containment-guard
+https://www.alinme.com/marketplace/ai-governance-report-generator
+https://www.alinme.com/marketplace/ai-cost-token-governor
+https://www.alinme.com/marketplace/bilingual-document-intelligence
+https://www.alinme.com/marketplace/duplicate-document-shield
+https://www.alinme.com/marketplace/document-consistency-graph
+https://www.alinme.com/marketplace/verifiable-control-certificate
+https://www.alinme.com/marketplace/decision-replay-auditor
+https://www.alinme.com/marketplace/cryptographic-evidence-passport
+https://www.alinme.com/marketplace/human-approval-gate
+https://www.alinme.com/marketplace/evidence-grounded-decision-engine
 https://www.alinme.com/marketplace/evidence-grounding-validator
 https://www.alinme.com/marketplace/evidence-ledger-auditor
-https://www.alinme.com/marketplace/agent-limits-and-degradation-reviewer
-https://www.alinme.com/marketplace/orbital-evidence-chain-pack
-https://www.alinme.com/marketplace/mode-boundary-guard
+https://www.alinme.com/marketplace/public-claims-verifier
 https://www.alinme.com/marketplace/prompt-library-governance-reviewer
-https://www.alinme.com/marketplace/production-agent-systems-engineering-package
-https://www.alinme.com/marketplace/senior-ai-prompt-systems-for-engineers-1000-prompts
+https://www.alinme.com/marketplace/plan-then-execute-architecture-reviewer
+https://www.alinme.com/marketplace/coding-agent-field-evaluator
+https://www.alinme.com/marketplace/sponsored-research-critic
+https://www.alinme.com/marketplace/evidence-grounded-rag-reviewer
+https://www.alinme.com/marketplace/early-stage-ai-product-evaluator
+https://www.alinme.com/marketplace/agent-standards-evidence-mapper
+https://www.alinme.com/marketplace/agent-limits-and-degradation-reviewer
+https://www.alinme.com/marketplace/agent-access-and-data-auditor
+https://www.alinme.com/marketplace/agent-change-governance-reviewer
+https://www.alinme.com/marketplace/agent-input-trust-reviewer
+https://www.alinme.com/marketplace/agent-assurance-evidence-kit
+https://www.alinme.com/marketplace/pagelm-architecture-evaluation
+https://www.alinme.com/marketplace/ibm-bob-technical-evaluation
 https://www.alinme.com/marketplace/tool-contract-patterns-for-production-agents
 https://www.alinme.com/marketplace/agentic-systems-implementation-course-package
-https://www.alinme.com/marketplace/attention-mechanism
+https://www.alinme.com/marketplace/agentic-system-reviewer
+https://www.alinme.com/marketplace/senior-code-reviewer
 https://www.alinme.com/marketplace/agentic-system-design-playbook
-(Continue with every remaining Alinme public listing. Open each link, extract, and write the full description.)
+https://www.alinme.com/marketplace/agentic-workflow-builder
+https://www.alinme.com/marketplace/senior-ai-prompt-systems-for-engineers-1000-prompts
+https://www.alinme.com/marketplace/reliability-failure-semantics-reviewer
+https://www.alinme.com/marketplace/production-agent-systems-engineering-package
 
 AGENSI LINKS (OPEN EACH ONE AND WRITE THE DESCRIPTION)
-(Insert the 13 Agensi links here. Open each one and write the full 150–200 word description.)
+https://www.agensi.io/skills/azimi-enterprise-ai-intelligence-assurance-suite
+https://www.agensi.io/skills/azimi-global-trade-logistics-intelligence-suite
+https://www.agensi.io/skills/azimi-ai-governance-engineering-assurance-suite
+https://www.agensi.io/skills/azimi-evidence-decision-assurance-suite
+https://www.agensi.io/skills/evidence-grounding-validator
+https://www.agensi.io/skills/evidence-ledger-auditor
+https://www.agensi.io/skills/ai-system-review-skills-pack
+https://www.agensi.io/skills/agent-standards-evidence-mapper
+https://www.agensi.io/skills/agent-limits-and-degradation-reviewer
+https://www.agensi.io/skills/agent-input-trust-reviewer
+https://www.agensi.io/skills/agent-change-governance-reviewer
+https://www.agensi.io/skills/agent-access-and-data-auditor
+https://www.agensi.io/skills/agent-auditor-question-bank
 
 EXACT WORK SEQUENCE
 
