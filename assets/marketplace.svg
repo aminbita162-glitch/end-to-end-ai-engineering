@@ -16,11 +16,11 @@
     <text x="64" y="202" font-size="12" fill="#9DAFBE">Reference publications</text>
 
     <rect x="294" y="150" width="212" height="62" rx="8" fill="none" stroke="#7093C3" stroke-width="1.2" />
-    <text x="310" y="182" font-size="26" font-weight="700" fill="#E8F0F5">8</text>
+    <text x="310" y="182" font-size="26" font-weight="700" fill="#E8F0F5">17</text>
     <text x="310" y="202" font-size="12" fill="#9DAFBE">Agent skills</text>
 
     <rect x="540" y="150" width="212" height="62" rx="8" fill="none" stroke="#E3AD57" stroke-width="1.2" />
-    <text x="556" y="182" font-size="26" font-weight="700" fill="#E8F0F5">6</text>
+    <text x="556" y="182" font-size="26" font-weight="700" fill="#E8F0F5">15</text>
     <text x="556" y="202" font-size="12" fill="#9DAFBE">Free listings</text>
   </g>
 
