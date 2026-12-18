@@ -1354,7 +1354,7 @@ Documents authored for senior and principal engineers who design, review or oper
 
 ## Library: Agensi
 
-The Agensi library indexes the agent skills listed on Agensi. Every listing page was opened and read on 2026-12-18; the thirteen entries 3.5–3.17 carry descriptions written from the live page content. Skills are used through a compatible AI agent connected to the Agensi MCP; the listing pages remain the authoritative source for availability, terms and current prices.
+The Agensi library indexes the agent skills listed on Agensi. Every listing page was opened and read on 2026-12-18; all seventeen entries 3.1–3.17 carry descriptions with explicit Is / Is not boundaries. Skills are used through a compatible AI agent connected to the Agensi MCP; the listing pages remain the authoritative source for availability, terms and current prices.
 
 ### 3.1 Senior Code Reviewer
 
@@ -1365,9 +1365,8 @@ The Agensi library indexes the agent skills listed on Agensi. Every listing page
 | **Access** | Paid |
 | **Links** | [Alinme](https://www.alinme.com/marketplace/senior-code-reviewer) · [Agensi](https://www.agensi.io/skills/senior-code-reviewer) |
 
-**Is:** A principal-level code review covering concurrency under load, security boundaries, resource bounds, failure semantics and maintainability at scale. Accepts source code, pull-request diffs or architecture documents as text.
+**Description:** Senior Code Reviewer is a principal-level code review skill that turns a hard review task into a repeatable procedure with a fixed report format, producing structured, evidence-backed findings instead of narrative feedback. It serves senior engineers who need structured review output for pull requests, security audits, or principal-level critique of production code. The skill examines concurrency under load, security boundaries, resource bounds, failure semantics, and maintainability at ten-times scale, and accepts source code, pull-request diffs, or architecture documents as text. Every finding is severity-ranked — Critical, High, Medium, or Low — and states the supporting evidence, the impact, and the required fix; the review closes with an unambiguous verdict of PASS, CONDITIONAL, or FAIL, with no praise or filler. The result is a concise, inspectable critique that keeps attention on concrete defects and required changes, usable directly in review discussions or audit records without extracting signal from commentary. It is not a linting or style tool: it invents no metrics or line numbers and gives no general advice outside evidenced findings. It does not modify the codebase, execute tests, or certify production readiness; the verdict remains subject to the reviewing engineer's judgment and further validation.
 
-**Is not:** A linting or style tool. It does not invent metrics or line numbers, and it gives no general advice outside evidenced findings.
 ### 3.2 Reliability & Failure Semantics Reviewer
 
 | | |
@@ -1377,9 +1376,8 @@ The Agensi library indexes the agent skills listed on Agensi. Every listing page
 | **Access** | Paid |
 | **Links** | [Alinme](https://www.alinme.com/marketplace/reliability-failure-semantics-reviewer) · [Agensi](https://www.agensi.io/skills/reliability-failure-semantics-reviewer) |
 
-**Is:** A review of system boundaries, state handling, tool failure modes, retry and backoff behavior, timeouts, recovery paths, resource bounds and failure observability. Framework-agnostic; usable before deployment, during incident review or when evaluating an existing architecture.
+**Description:** Reliability & Failure Semantics Reviewer is a senior principal-level review skill for AI agent system reliability, failure modes, recovery design, and operational resilience. It serves senior engineers and architects who design, review, or operate production agent systems, and it is framework-agnostic: usable before deployment, during incident review, or when evaluating an existing architecture. The review inspects system boundaries, state handling, tool failure modes, retry and backoff behavior, timeout handling, recovery paths, resource bounds, failure observability, concurrency, and LLM-specific failure modes. It returns only severity-ranked findings — Critical, High, Medium, or Low — each accompanied by evidence, an impact statement, and the required fix, and closes with an unambiguous verdict of PASS, CONDITIONAL, or FAIL, containing no praise or filler and giving teams issues ordered by severity rather than narrative commentary. It is not a live testing or monitoring tool: it works from a detailed description of the system's architecture or code, and it does not recommend new tools or frameworks. It does not modify code, execute the target system, or certify production readiness; the verdict and required fixes remain subject to the reviewing engineer's judgment and further validation.
 
-**Is not:** A live testing or monitoring tool; it works from a detailed description of the system's architecture or code. It does not recommend new tools or frameworks.
 ### 3.3 Agentic Workflow Builder
 
 | | |
@@ -1389,9 +1387,8 @@ The Agensi library indexes the agent skills listed on Agensi. Every listing page
 | **Access** | Paid |
 | **Links** | [Alinme](https://www.alinme.com/marketplace/agentic-workflow-builder) · [Agensi](https://www.agensi.io/skills/production-workflow-builder) |
 
-**Is:** A design skill for production-grade, multi-step agentic workflows: system boundaries, named states with transitions and invariants, per-tool preconditions and postconditions, retry and timeout behavior, partial-failure handling, human-in-the-loop gates, termination conditions, observability requirements and resource bounds. Framework-agnostic; intended for use before implementation.
+**Description:** Agentic Workflow Builder is a production-grade design skill for specifying multi-step agent workflows with explicit state machines, tool contracts, human gates, and failure semantics, used before implementation begins. It serves senior engineers and architects who need explicit, reviewable specifications rather than informal plans. The skill produces a structured design covering system boundaries; named states with transitions and invariants; per-tool preconditions and postconditions; retry and timeout behavior; partial-failure handling; human-in-the-loop gates; termination conditions; observability requirements; and resource bounds. It is framework-agnostic: the output is a workflow specification teams can examine, revise, and approve before any code is written, keeping failure semantics, tool contracts, and human gates visible from the start and reducing ambiguity when later implementation or review occurs. It needs the list of tools the workflow will use, and it works from the requirements it is given. It is not a code generator: its output is structured design documentation only — no filler and no code. It does not generate executable code, deploy workflows, or certify that an implemented system will behave as designed; final implementation and validation remain the responsibility of the engineering team.
 
-**Is not:** A code generator. Its output is structured design only. It needs the list of tools the workflow will use.
 ### 3.4 Agent Audit Trail Reviewer
 
 | | |
@@ -1401,9 +1398,7 @@ The Agensi library indexes the agent skills listed on Agensi. Every listing page
 | **Links** | [Agensi](https://www.agensi.io/skills/agent-audit-trail-reviewer) |
 | **Companion to** | [Agent Assurance Evidence Kit](#15-agent-assurance-evidence-kit) |
 
-**Is:** A review of the audit logs, receipts and event records of an AI agent system. Each log is graded from 0 to 4 and checked for coverage, ordering, tamper evidence, damage handling, truncation detection and correlation across restarts. Produces a log inventory, a coverage matrix of execution paths, ranked findings with fixes and effort estimates, and verifier tests.
-
-**Is not:** Legal advice or a certification. It cannot verify physical storage security, and it is limited to the logs, schemas, code or architecture descriptions supplied in the session.
+**Description:** Agent Audit Trail Reviewer is a review skill for the audit logs, receipts, and event records of an AI agent system, produced as a companion to the Agent Assurance Evidence Kit. It serves engineering leads, security owners, and auditors who must show whether an agent's recorded history can support an audit, a customer assessment, or a security review. Each supplied log is graded from 0 to 4 and checked for coverage, ordering, tamper evidence, damage handling, truncation detection, and correlation across restarts. The review produces a log inventory, a coverage matrix of execution paths, ranked findings with fixes and effort estimates, and verifier tests an outside reviewer can run, giving teams an evidence-based view of what their records actually demonstrate. The skill works from the logs, schemas, code, or architecture descriptions supplied in the session, and its findings stay within that material. It is not legal advice or a certification: it cannot verify physical storage security, and it establishes no compliance with any law or standard. Independent verification and authorized human oversight of the underlying records remain essential.
 
 ### 3.5 Azimi Enterprise AI Intelligence & Assurance Suite
 
@@ -1553,7 +1548,7 @@ The Agensi library indexes the agent skills listed on Agensi. Every listing page
 |------|--------|-------|
 | Alinme listings (106, entries 2.1 – 2.106) | Public listing page read on 2026-12-18; description written from the live page | OBSERVED |
 | Agensi listings (13, entries 3.5 – 3.17) | Public listing page read on 2026-12-18; description written from the live page | OBSERVED |
-| Agensi listings (Senior Code Reviewer, Reliability Failure Semantics Reviewer, Production Workflow Builder, Agent Audit Trail Reviewer) | Public listing page read | OBSERVED |
+| Agensi listings (Senior Code Reviewer, Reliability Failure Semantics Reviewer, Production Workflow Builder, Agent Audit Trail Reviewer) | Public listing page read on 2026-12-18; description written from the verified card content | OBSERVED |
 | Gumroad listings (6 products) and the Gumroad storefront | Public listing page read | OBSERVED |
 | Alinme free listings (6) | Seller profile page read; individual pages not opened | OBSERVED (profile page) |
 | Skills 2.107, 2.108 | No listing URL available to the portfolio | NOT LINKED |
