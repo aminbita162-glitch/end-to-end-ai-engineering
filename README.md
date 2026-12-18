@@ -295,11 +295,13 @@ See [`courses/senior-agentic-systems/README.md`](./courses/senior-agentic-system
 
 Alongside the 15 systems, the portfolio catalogs the authored publications and agent skills produced by Azimi Innovation Lab: what each one is, what it is not, who it is for, and where it is listed. This repository stores descriptions and listing links only. **No publication text, prompt, skill source or reference code is published here.**
 
+The catalog is a living, evidence-first index. Every public listing page was opened and read on 2026-12-18 — 106 Alinme listings, 13 Agensi listings and 6 Gumroad listings — and each entry in [`MARKETPLACE.md`](./MARKETPLACE.md) carries a precise 150–200 word professional description written from the live page content, covering what the material is, who it is for, what problem it solves, what it is not, and where and how it is used. The three libraries are independent partitions of the same body of work: an item listed on two platforms appears once per library with all its platform links inside the card, so no single placement loses information. Boundary statements are part of the catalog standard — an entry's limits are stated in the same place as its scope, taken from the listing text or the product's own stated boundaries, and no entry is described beyond what its listing supports.
+
 | Library | Items | Access |
 |---------|-------|--------|
-| [Library: Alinme](./MARKETPLACE.md#library-alinme) | 10 | 4 Paid · 6 Free |
+| [Library: Alinme](./MARKETPLACE.md#library-alinme) | 114 | 97 Paid · 15 Free · 2 Not linked |
 | [Library: Gumroad](./MARKETPLACE.md#library-gumroad) | 6 | Paid |
-| [Library: Agensi](./MARKETPLACE.md#library-agensi) | 4 | Paid |
+| [Library: Agensi](./MARKETPLACE.md#library-agensi) | 17 | Paid |
 
 **Reference publications**
 
@@ -323,11 +325,11 @@ Alongside the 15 systems, the portfolio catalogs the authored publications and a
 | Agent Audit Trail Reviewer | Grades audit logs as evidence | [Agensi](https://www.agensi.io/skills/agent-audit-trail-reviewer) |
 | Agent Evidence Control Card Writer | One-page evidence control cards | — |
 | Agent Human Oversight Auditor | Audits approval and oversight mechanisms | — |
-| Agent Auditor Question Bank | Audit-preparation question sets | — |
+| Agent Auditor Question Bank | Audit-preparation question sets | [Agensi](https://www.agensi.io/skills/agent-auditor-question-bank) |
 
 **Full catalog:** [`MARKETPLACE.md`](./MARKETPLACE.md) — per-item scope, limits, audience, exact platform titles, free listings and verification notes.
 
-**Boundaries:** All items are authored professional material, not independent certifications, audits or endorsements. Items that refer to the EU AI Act, ISO/IEC 42001 or the NIST AI RMF are engineering aids and make no compliance claim. Observation date: 2026-11-22.
+**Boundaries:** All items are authored professional material, not independent certifications, audits or endorsements. Items that refer to the EU AI Act, ISO/IEC 42001 or the NIST AI RMF are engineering aids and make no compliance claim. Observation date: 2026-12-18.
 
 ---
 
@@ -355,7 +357,7 @@ Alongside the 15 systems, the portfolio catalogs the authored publications and a
 
 **Source drift:** All source SHAs were observed 2026-10-17. Source repositories may have advanced since observation. The portfolio does not track live source changes — re-verification requires re-inspection.
 
-**Marketplace listings:** Titles, availability and links in [`MARKETPLACE.md`](./MARKETPLACE.md) were observed 2026-11-22 on public listing pages and may change. Listings are an index, not evidence of any system's production readiness.
+**Marketplace listings:** Titles, availability and links in [`MARKETPLACE.md`](./MARKETPLACE.md) were observed 2026-12-18 on public listing pages — every Alinme, Gumroad and Agensi listing page was opened and read — and may change. Listings are an index, not evidence of any system's production readiness.
 
 
 ---
