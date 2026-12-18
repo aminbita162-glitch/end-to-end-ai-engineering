@@ -1,28 +1,59 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 240" width="800" height="240" role="img" aria-labelledby="mkt-title mkt-desc">
-  <title id="mkt-title">Marketplace &#8212; Publications and Agent Skills</title>
-  <desc id="mkt-desc">Catalog banner: six reference publications, eight agent skills and six free listings, with the platforms where they are listed.</desc>
-  <rect width="800" height="240" fill="#071321" rx="12" />
-  <rect x="0" y="0" width="800" height="3" fill="#48C7D9" opacity="0.6" rx="12" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 460" width="1200" height="460" role="img" aria-labelledby="mkt-title mkt-desc">
+  <title id="mkt-title">Marketplace &#8212; Alinme, Agensi and Gumroad Libraries</title>
+  <desc id="mkt-desc">Catalog banner: three libraries &#8212; Alinme with 114 documents, Agensi with 17 documents, and Gumroad with 6 documents.</desc>
 
-  <text x="48" y="62" font-family="-apple-system, system-ui, sans-serif" font-size="30" font-weight="700" fill="#E8F0F5" text-rendering="geometricPrecision">Marketplace</text>
-  <text x="48" y="90" font-family="-apple-system, system-ui, sans-serif" font-size="15" fill="#48C7D9" text-rendering="geometricPrecision">Publications and Agent Skills</text>
-  <text x="48" y="112" font-family="-apple-system, system-ui, sans-serif" font-size="12" fill="#9DAFBE" text-rendering="geometricPrecision">Azimi Innovation Lab &#183; catalog and listing links only &#183; no product content stored here</text>
+  <!-- Background -->
+  <defs>
+    <linearGradient id="mkt-accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#48C7D9" />
+      <stop offset="0.5" stop-color="#7093C3" />
+      <stop offset="1" stop-color="#E3AD57" />
+    </linearGradient>
+    <linearGradient id="mkt-glow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#48C7D9" stop-opacity="0.08" />
+      <stop offset="1" stop-color="#48C7D9" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="460" fill="#071321" rx="20" />
+  <rect x="0" y="0" width="1200" height="460" fill="url(#mkt-glow)" rx="20" />
+  <rect x="0" y="0" width="1200" height="4" fill="url(#mkt-accent)" opacity="0.85" rx="2" />
 
-  <line x1="48" y1="132" x2="752" y2="132" stroke="#7093C3" stroke-width="1" opacity="0.5" />
-
+  <!-- Header -->
   <g font-family="-apple-system, system-ui, sans-serif" text-rendering="geometricPrecision">
-    <rect x="48" y="150" width="212" height="62" rx="8" fill="none" stroke="#48C7D9" stroke-width="1.2" />
-    <text x="64" y="182" font-size="26" font-weight="700" fill="#E8F0F5">6</text>
-    <text x="64" y="202" font-size="12" fill="#9DAFBE">Reference publications</text>
-
-    <rect x="294" y="150" width="212" height="62" rx="8" fill="none" stroke="#7093C3" stroke-width="1.2" />
-    <text x="310" y="182" font-size="26" font-weight="700" fill="#E8F0F5">17</text>
-    <text x="310" y="202" font-size="12" fill="#9DAFBE">Agent skills</text>
-
-    <rect x="540" y="150" width="212" height="62" rx="8" fill="none" stroke="#E3AD57" stroke-width="1.2" />
-    <text x="556" y="182" font-size="26" font-weight="700" fill="#E8F0F5">15</text>
-    <text x="556" y="202" font-size="12" fill="#9DAFBE">Free listings</text>
+    <text x="64" y="88" font-size="42" font-weight="700" fill="#E8F0F5">Marketplace</text>
+    <text x="64" y="122" font-size="18" fill="#48C7D9">Authored Publications and Agent Skills</text>
+    <text x="64" y="148" font-size="13" fill="#9DAFBE">Azimi Innovation Lab &#183; catalog and listing links only &#183; no product content stored here</text>
+    <text x="1136" y="88" font-size="14" fill="#7093C3" text-anchor="end">Three libraries</text>
   </g>
 
-  <text x="752" y="62" font-family="-apple-system, system-ui, sans-serif" font-size="11" fill="#7093C3" text-anchor="end" text-rendering="geometricPrecision">Gumroad &#183; Alinme &#183; Agensi</text>
+  <!-- Library cards -->
+  <g font-family="-apple-system, system-ui, sans-serif" text-rendering="geometricPrecision">
+
+    <!-- Alinme -->
+    <rect x="64" y="188" width="336" height="212" rx="18" fill="#0C1B2B" stroke="#48C7D9" stroke-opacity="0.35" stroke-width="1.5" />
+    <rect x="64" y="188" width="336" height="4" rx="2" fill="#48C7D9" opacity="0.9" />
+    <circle cx="108" cy="236" r="7" fill="#48C7D9" opacity="0.9" />
+    <text x="126" y="242" font-size="22" font-weight="600" fill="#E8F0F5">Alinme</text>
+    <text x="92" y="330" font-size="58" font-weight="700" fill="#48C7D9">114</text>
+    <text x="92" y="364" font-size="15" fill="#9DAFBE">documents</text>
+
+    <!-- Agensi -->
+    <rect x="432" y="188" width="336" height="212" rx="18" fill="#0C1B2B" stroke="#7093C3" stroke-opacity="0.35" stroke-width="1.5" />
+    <rect x="432" y="188" width="336" height="4" rx="2" fill="#7093C3" opacity="0.9" />
+    <circle cx="476" cy="236" r="7" fill="#7093C3" opacity="0.9" />
+    <text x="494" y="242" font-size="22" font-weight="600" fill="#E8F0F5">Agensi</text>
+    <text x="460" y="330" font-size="58" font-weight="700" fill="#7093C3">17</text>
+    <text x="460" y="364" font-size="15" fill="#9DAFBE">documents</text>
+
+    <!-- Gumroad -->
+    <rect x="800" y="188" width="336" height="212" rx="18" fill="#0C1B2B" stroke="#E3AD57" stroke-opacity="0.35" stroke-width="1.5" />
+    <rect x="800" y="188" width="336" height="4" rx="2" fill="#E3AD57" opacity="0.9" />
+    <circle cx="844" cy="236" r="7" fill="#E3AD57" opacity="0.9" />
+    <text x="862" y="242" font-size="22" font-weight="600" fill="#E8F0F5">Gumroad</text>
+    <text x="828" y="330" font-size="58" font-weight="700" fill="#E3AD57">6</text>
+    <text x="828" y="364" font-size="15" fill="#9DAFBE">documents</text>
+  </g>
+
+  <!-- Footer -->
+  <text x="1136" y="430" font-family="-apple-system, system-ui, sans-serif" font-size="12" fill="#7093C3" text-anchor="end" text-rendering="geometricPrecision">Gumroad &#183; Agensi &#183; Alinme</text>
 </svg>
